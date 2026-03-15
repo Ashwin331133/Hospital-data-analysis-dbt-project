@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+    - name: raw
+      database: Hospital_Patient_Analytics
+      schema: raw
+      tables:
+          - name: patients 
+          - name: doctors
+          - name: departments
+          - name: appointments
+          - name: treatments

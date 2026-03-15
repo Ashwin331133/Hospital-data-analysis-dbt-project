@@ -1,0 +1,21 @@
+doctor_id,doctor_name,specialization,department_id,joining_date
+1,Dr. Ashish Singh,Pediatrician,4,2019-10-02
+2,Dr. Rohit Gupta,Pediatrician,3,2020-11-22
+3,Dr. Vivek Joshi,Cardiologist,1,2019-11-19
+4,Dr. Anurag Patel,Neurologist,3,2019-04-05
+5,Dr. Pankaj Kapoor,Cardiologist,1,2020-08-12
+6,Dr. Sunil Kumar,Pediatrician,5,2023-03-22
+7,Dr. Ramesh Kapoor,Physician,2,2019-04-15
+8,Dr. Ajay Nair,Physician,2,2021-10-30
+9,Dr. Sandeep Gupta,Orthopedic,2,2020-11-11
+10,Dr. Nitin Sharma,Cardiologist,3,2020-01-20
+11,Dr. Alok Nair,Cardiologist,5,2022-08-21
+12,Dr. Dinesh Patel,Orthopedic,1,2018-02-07
+13,Dr. Mukesh Gupta,Orthopedic,4,2018-08-18
+14,Dr. Pradeep Nair,Orthopedic,1,2021-10-20
+15,Dr. Kunal Gupta,Pediatrician,4,2019-07-17
+16,Dr. Rajat Singh,Cardiologist,1,2019-03-14
+17,Dr. Tarun Patel,Pediatrician,5,2022-12-05
+18,Dr. Vikas Mehta,Orthopedic,4,2021-07-30
+19,Dr. Sameer Kumar,Cardiologist,3,2018-01-27
+20,Dr. Anil Reddy,Pediatrician,1,2018-08-14
